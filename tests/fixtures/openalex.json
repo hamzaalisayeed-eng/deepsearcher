@@ -1,0 +1,56 @@
+{
+ "results": [
+  {
+   "id": "https://openalex.org/W1",
+   "doi": "https://doi.org/10.1000/ABC.1",
+   "title": "A study of <i>widgets</i>",
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ada Example"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Bo Sample"
+     }
+    }
+   ],
+   "publication_date": "2021-03-04",
+   "type": "article",
+   "cited_by_count": 12,
+   "is_retracted": true,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Widgets",
+     "type": "journal"
+    }
+   },
+   "open_access": {
+    "oa_url": "https://example.org/w.pdf"
+   },
+   "abstract_inverted_index": {
+    "Widgets": [
+     0
+    ],
+    "fail": [
+     2
+    ],
+    "often": [
+     1
+    ]
+   }
+  },
+  {
+   "id": null,
+   "title": "broken"
+  },
+  {
+   "id": "https://openalex.org/W2",
+   "title": "Early widgets",
+   "type": "preprint",
+   "authorships": null,
+   "primary_location": null
+  }
+ ]
+}

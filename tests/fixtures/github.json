@@ -1,0 +1,20 @@
+{
+ "items": [
+  {
+   "full_name": "example/widgets",
+   "html_url": "https://github.com/example/widgets",
+   "owner": {
+    "login": "example"
+   },
+   "pushed_at": "2026-02-03T00:00:00Z",
+   "created_at": "2020-01-01T00:00:00Z",
+   "stargazers_count": 5,
+   "forks_count": 1,
+   "open_issues_count": 2,
+   "description": null,
+   "language": "Python",
+   "license": null,
+   "archived": true
+  }
+ ]
+}

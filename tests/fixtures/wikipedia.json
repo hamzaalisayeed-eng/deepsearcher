@@ -1,0 +1,12 @@
+{
+ "query": {
+  "search": [
+   {
+    "title": "Widget (tool)",
+    "pageid": 5,
+    "snippet": "A <span class=\"searchmatch\">widget</span> is",
+    "timestamp": "2026-01-02T03:04:05Z"
+   }
+  ]
+ }
+}

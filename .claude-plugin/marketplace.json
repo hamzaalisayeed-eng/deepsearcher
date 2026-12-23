@@ -1,0 +1,12 @@
+{
+  "name": "deepsearcher",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "description": "Multi-source research with a citation checker.",
+  "plugins": [
+    {
+      "name": "deepsearcher",
+      "source": "./",
+      "description": "Multi-source research with one evidence store and a citation checker."
+    }
+  ]
+}

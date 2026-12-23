@@ -1,0 +1,36 @@
+{
+ "resultList": {
+  "result": [
+   {
+    "id": "111",
+    "source": "MED",
+    "pmid": "111",
+    "pmcid": "PMC9",
+    "isOpenAccess": "Y",
+    "doi": "10.1000/med",
+    "title": "Widget trial.",
+    "authorString": "Example A, Sample B.",
+    "firstPublicationDate": "2022-05-06",
+    "citedByCount": 7,
+    "abstractText": "<h4>Aim</h4>Test widgets.",
+    "journalInfo": {
+     "journal": {
+      "title": "Clinical Widgets"
+     }
+    },
+    "pubTypeList": {
+     "pubType": [
+      "Randomized Controlled Trial",
+      "Retracted Publication"
+     ]
+    }
+   },
+   {
+    "id": "PPR5",
+    "source": "PPR",
+    "title": "Widget preprint",
+    "pubYear": "2023"
+   }
+  ]
+ }
+}

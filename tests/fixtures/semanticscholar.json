@@ -1,0 +1,36 @@
+{
+ "total": 2,
+ "data": [
+  {
+   "paperId": "p1",
+   "title": "Widgets reviewed",
+   "url": "https://www.semanticscholar.org/paper/p1",
+   "abstract": null,
+   "authors": [
+    {
+     "name": "Ada Example"
+    }
+   ],
+   "year": 2020,
+   "publicationDate": null,
+   "citationCount": 4,
+   "externalIds": {
+    "DOI": "10.1000/s2",
+    "ArXiv": "2001.00001"
+   },
+   "publicationTypes": [
+    "JournalArticle"
+   ],
+   "venue": "Widget Letters",
+   "openAccessPdf": null
+  },
+  {
+   "paperId": "p2",
+   "title": "Draft widgets",
+   "authors": [],
+   "venue": "arXiv.org",
+   "publicationTypes": null,
+   "externalIds": null
+  }
+ ]
+}

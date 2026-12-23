@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "question_id": 9,
+   "title": "Why &quot;widgets&quot;?",
+   "link": "https://stackoverflow.com/questions/9/why",
+   "owner": {
+    "display_name": "Zo&euml;"
+   },
+   "creation_date": 1262310706,
+   "score": 3,
+   "answer_count": 1,
+   "view_count": 100,
+   "body": "<p>Because <code>x</code></p>",
+   "tags": [
+    "widget"
+   ]
+  }
+ ],
+ "quota_remaining": 5,
+ "backoff": 3
+}

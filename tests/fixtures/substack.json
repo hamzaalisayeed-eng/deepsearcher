@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "type": "profileSearchResults",
+   "results": []
+  },
+  {
+   "type": "comment",
+   "comment": {}
+  },
+  {
+   "type": "post",
+   "publication": {
+    "name": "Widget Weekly"
+   },
+   "post": {
+    "id": 77,
+    "title": "On widgets",
+    "canonical_url": "https://widgets.substack.com/p/on-widgets",
+    "post_date": "2026-01-01T00:00:00Z",
+    "publishedBylines": [
+     {
+      "name": "Ada"
+     },
+     {
+      "name": "Ada"
+     }
+    ],
+    "reactions": {
+     "❤": 5
+    },
+    "restacks": 1,
+    "subtitle": "Sub",
+    "truncated_body_text": "Body",
+    "audience": "only_paid"
+   }
+  }
+ ]
+}

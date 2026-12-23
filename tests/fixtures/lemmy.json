@@ -1,0 +1,31 @@
+{
+ "posts": [
+  {
+   "post": {
+    "id": 1,
+    "name": "Widget talk",
+    "ap_id": "https://lemmy.example/post/1",
+    "published": "2024-05-06T00:00:00Z",
+    "body": "hello"
+   },
+   "creator": {
+    "name": "ada"
+   },
+   "community": {
+    "name": "widgets"
+   },
+   "counts": {
+    "score": 9,
+    "comments": 2
+   }
+  },
+  {
+   "post": {
+    "id": 2,
+    "name": "x",
+    "ap_id": "https://lemmy.example/post/2",
+    "removed": true
+   }
+  }
+ ]
+}

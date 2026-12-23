@@ -1,0 +1,18 @@
+{
+ "organic_results": [
+  {
+   "result_id": "g1",
+   "title": "Widgets",
+   "link": "https://example.org/w",
+   "snippet": "On widgets",
+   "publication_info": {
+    "summary": "A Example - Journal of 1900 Things, 2016 - Elsevier"
+   },
+   "inline_links": {
+    "cited_by": {
+     "total": 99
+    }
+   }
+  }
+ ]
+}

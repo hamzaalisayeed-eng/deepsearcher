@@ -1,0 +1,53 @@
+{
+ "message": {
+  "items": [
+   {
+    "DOI": "10.2139/ssrn.1234567",
+    "title": [
+     "Widget Returns"
+    ],
+    "author": [
+     {
+      "given": "Ada",
+      "family": "Example"
+     },
+     {
+      "name": "Widget Group"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       6
+      ]
+     ]
+    },
+    "type": "posted-content",
+    "abstract": "<jats:p>Returns &amp; risk.</jats:p>",
+    "is-referenced-by-count": 3
+   },
+   {
+    "DOI": "10.1000/xyz",
+    "title": [
+     "RETRACTED: Widget cures"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "journal-article",
+    "container-title": [
+     "Widget Letters"
+    ]
+   },
+   {
+    "DOI": "10.1000/nope",
+    "type": "component"
+   }
+  ]
+ }
+}

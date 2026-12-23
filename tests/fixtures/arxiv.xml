@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+<entry><id>http://arxiv.org/abs/2101.00001v3</id><title>Widgets
+  at scale</title><published>2021-01-02T00:00:00Z</published><summary>We scale widgets.</summary><author><name>Ada Example</name></author><arxiv:journal_ref>J. Widgets 1 (2022)</arxiv:journal_ref></entry>
+<entry><id>http://arxiv.org/abs/hep-th/9901001v1</id><title>Old widgets</title><published>1999-01-01T00:00:00Z</published><summary>Old.</summary></entry></feed>

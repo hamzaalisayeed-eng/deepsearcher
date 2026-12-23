@@ -1,0 +1,10 @@
+{
+  "name": "deepsearcher",
+  "version": "1.0.0",
+  "description": "Multi-source research with one evidence store and a citation checker. Papers, code, forums, newsletters, video and the web.",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "homepage": "https://github.com/hamzaalisayeed-eng/deepsearcher",
+  "repository": "https://github.com/hamzaalisayeed-eng/deepsearcher",
+  "license": "MIT",
+  "keywords": ["research", "citations", "literature-review", "openalex", "arxiv", "ssrn"]
+}

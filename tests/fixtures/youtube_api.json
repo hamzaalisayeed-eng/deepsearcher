@@ -1,0 +1,17 @@
+{
+ "items": [
+  {
+   "id": "abcdefghijk",
+   "snippet": {
+    "title": "Widgets 101",
+    "channelTitle": "Ada",
+    "publishedAt": "2025-06-07T00:00:00Z",
+    "description": "d"
+   },
+   "statistics": {
+    "viewCount": "1000",
+    "likeCount": "10"
+   }
+  }
+ ]
+}
